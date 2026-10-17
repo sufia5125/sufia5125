@@ -26,7 +26,7 @@
       <br>
       <b>Software Engineering Undergrad</b> (Class of 2027)<br><br>
       I find computers extremely cool. I love that scientists basically took a lump of metal and zapped it to make it do math! My current interests lie in full stack development, cybersecurity, and operating systems.<br>
-      I've tinkered around and done some projects, like <b>ArtWall</b> (a full-stack web app for art prints), <b>Cyber-toolkit</b> (to understand the fundamentals of cybersecurity) and <b>Escape Room</b> (design-focused Unity game). I'm currently reading Linux Basics for Hackers to learn various tools on Kali.<br><br>Check out my <a href= "https://doi.org/10.5281/zenodo.21826280"> preprint</a> on comparison of ML models for forensic photo matching.
+      I've tinkered around and done some projects, like <b>ArtWall</b> (a full-stack web app for art prints), <b>Cyber-toolkit</b> (to understand the fundamentals of cybersecurity) and <b>Escape Room</b> (design-focused Unity game). I'm currently reading Linux Systems Programming and it's hurting my brain :P<br><br>Check out my <a href= "https://doi.org/10.5281/zenodo.21826280"> preprint</a> on comparison of ML models for forensic photo matching.
     </td>
     <td align="center" valign="middle" width="30%">
       <a href="https://postimg.cc/NyFKLkth">
