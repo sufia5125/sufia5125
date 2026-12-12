@@ -1,7 +1,5 @@
 <div align="center">
-  <a href="https://postimg.cc/XBBCDcJP">
-    <img src="https://i.postimg.cc/prqJrstP/20260612-025300.jpg" width="100%" alt="Coding Quotes"/>
-  </a>
+    <img src="/assets/20260612-025300.jpg" width="100%" alt="Coding Quotes"/>
 </div>
 
 <table>
@@ -29,15 +27,11 @@
       I've tinkered around and done some projects, like <b>ArtWall</b> (a full-stack web app for art prints), <b>Cyber-toolkit</b> (to understand the fundamentals of cybersecurity) and <b>Escape Room</b> (design-focused Unity game). I'm currently reading Linux Systems Programming and it's hurting my brain :P<br><br>Check out my <a href= "https://doi.org/10.5281/zenodo.21826280"> preprint</a> on comparison of ML models for forensic photo matching.
     </td>
     <td align="center" valign="middle" width="30%">
-      <a href="https://postimg.cc/NyFKLkth">
-        <img src="https://i.postimg.cc/YSfYndyS/20260612-021944.png" width="220" alt="About Me Portrait"/>
-      </a>
+        <img src="/assets/20260612-021944.png" width="220" alt="About Me Portrait"/>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <a href="https://postimg.cc/XBBCDcJP">
-    <img src="https://i.postimg.cc/prqJrstP/20260612-025300.jpg" width="100%" alt="Coding Quotes"/>
-  </a>
+    <img src="/assets/20260612-025300.jpg" width="100%" alt="Coding Quotes"/>
 </div>
